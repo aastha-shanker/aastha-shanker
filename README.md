@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Aastha Shanker — Software Developer and Machine Learning Engineer" />
+  <img src="./profile-banner.png" width="100%" alt="Aastha Shanker — Software Developer and Machine Learning Engineer" />
 
   <br/>
 
@@ -13,14 +13,14 @@
 <br/>
 
 <div align="center">
-  <img src="assets/intro.svg" width="100%" alt="Introduction — Aastha Shanker" />
+  <img src="./intro.svg" width="100%" alt="Introduction — Aastha Shanker" />
 </div>
 
 ## SELECTED WORK
 
 <div align="center">
   <a href="https://signal-scope-v1.vercel.app/">
-    <img src="assets/signalscope.svg" width="100%" alt="SignalScope — financial market intelligence platform" />
+    <img src="./signalscope.svg" width="100%" alt="SignalScope — financial market intelligence platform" />
   </a>
   <p>
     <a href="https://signal-scope-v1.vercel.app/">LIVE APPLICATION ↗</a>
@@ -31,7 +31,7 @@
 
 <div align="center">
   <a href="https://agnidrishti-v1.vercel.app/">
-    <img src="assets/agnidrishti.svg" width="100%" alt="AgniDrishti — Smart India Hackathon 2026 project" />
+    <img src="./agnidrishti.svg" width="100%" alt="AgniDrishti — Smart India Hackathon 2026 project" />
   </a>
   <p>
     <a href="https://agnidrishti-v1.vercel.app/">LIVE APPLICATION ↗</a>
@@ -43,7 +43,7 @@
 ## TECHNOLOGY STACK
 
 <div align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Programming languages, development tools, data science, machine learning and NLP technologies" />
+  <img src="./tech-stack.svg" width="100%" alt="Programming languages, development tools, data science, machine learning and NLP technologies" />
 </div>
 
 ## GITHUB ACTIVITY
