@@ -1,0 +1,114 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="340"
+     viewBox="0 0 1000 340">
+
+  <rect width="1000" height="340" fill="#090909"/>
+  <rect x="1" y="1" width="998" height="338"
+        fill="none" stroke="#45453F"/>
+
+  <!-- Structural lines -->
+  <path d="M0 48H1000 M0 295H1000"
+        stroke="#45453F" fill="none"/>
+  <path d="M680 48V295"
+        stroke="#45453F" fill="none"/>
+
+  <!-- Header -->
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="30"
+          fill="#888880" font-size="11"
+          letter-spacing="3">
+      PROJECT / 002
+    </text>
+
+    <text x="970" y="30"
+          fill="#888880" font-size="11"
+          text-anchor="end" letter-spacing="2">
+      SMART INDIA HACKATHON / 2026
+    </text>
+
+    <!-- Project title -->
+    <text x="30" y="112"
+          fill="#F2F0EA" font-size="43"
+          font-weight="bold" letter-spacing="-1">
+      AGNIDRISHTI
+    </text>
+
+    <text x="32" y="145"
+          fill="#AAA99F" font-size="15">
+      Engineering solutions through collaborative innovation.
+    </text>
+
+    <!-- Responsibility -->
+    <text x="32" y="192"
+          fill="#888880" font-size="11"
+          letter-spacing="2">
+      MY RESPONSIBILITY
+    </text>
+
+    <text x="32" y="221"
+          fill="#F2F0EA" font-size="20"
+          font-weight="bold">
+      BACKEND IN-CHARGE
+    </text>
+
+    <text x="32" y="248"
+          fill="#AAA99F" font-size="13">
+      Backend engineering and system integration.
+    </text>
+
+    <!-- Backend panel -->
+    <text x="710" y="83"
+          fill="#888880" font-size="11"
+          letter-spacing="2">
+      INFRASTRUCTURE
+    </text>
+
+    <text x="710" y="117"
+          fill="#F2F0EA" font-size="18"
+          font-weight="bold">
+      BACKEND SERVICE
+    </text>
+
+    <circle cx="717" cy="145" r="4" fill="#A6A69E"/>
+
+    <text x="730" y="149"
+          fill="#AAA99F" font-size="12">
+      Render deployment
+    </text>
+
+    <text x="710" y="185"
+          fill="#888880" font-size="11"
+          letter-spacing="2">
+      PROJECT LINKS
+    </text>
+
+    <!-- Footer links are informational labels.
+         Make the SVG itself clickable via README HTML wrappers. -->
+    <text x="710" y="215"
+          fill="#F2F0EA" font-size="12"
+          font-weight="bold">
+      LIVE APPLICATION ↗
+    </text>
+
+    <text x="710" y="243"
+          fill="#F2F0EA" font-size="12"
+          font-weight="bold">
+      WAKE-UP BACKEND ↗
+    </text>
+
+    <!-- Footer -->
+    <text x="30" y="322"
+          fill="#77776F" font-size="10"
+          letter-spacing="2">
+      ENGINEERING / COLLABORATION / DELIVERY
+    </text>
+
+    <text x="970" y="322"
+          fill="#888880" font-size="10"
+          text-anchor="end">
+      AS — 2026
+    </text>
+  </g>
+</svg>

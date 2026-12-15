@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <rect width="1000" height="300" fill="#090909"/>
+  <rect x="1" y="1" width="998" height="298" fill="none" stroke="#45453F"/>
+  <path d="M0 48H1000M0 260H1000" stroke="#45453F"/>
+  <path d="M680 48V260" stroke="#45453F"/>
+
+  <g font-family="Arial,sans-serif">
+    <text x="30" y="31" fill="#888880" font-size="11" letter-spacing="3">PROJECT / 001</text>
+    <text x="970" y="31" fill="#888880" font-size="11" text-anchor="end" letter-spacing="2">FINANCIAL INTELLIGENCE</text>
+
+    <text x="30" y="105" fill="#F2F0EA" font-size="42" font-weight="bold" letter-spacing="-1">SIGNALSCOPE</text>
+    <text x="32" y="137" fill="#AAA99F" font-size="15">AI-powered financial market intelligence platform.</text>
+
+    <text x="32" y="185" fill="#888880" font-size="11" letter-spacing="2">CORE SYSTEMS</text>
+    <text x="32" y="210" fill="#F2F0EA" font-size="13">News ingestion  /  FinBERT sentiment analysis</text>
+    <text x="32" y="234" fill="#F2F0EA" font-size="13">Market insights  /  Interactive dashboard</text>
+
+    <text x="710" y="85" fill="#888880" font-size="11" letter-spacing="2">STACK</text>
+    <text x="710" y="112" fill="#F2F0EA" font-size="14">Python · FastAPI</text>
+    <text x="710" y="137" fill="#F2F0EA" font-size="14">React · Vite</text>
+    <text x="710" y="162" fill="#F2F0EA" font-size="14">PostgreSQL · Neon</text>
+    <text x="710" y="187" fill="#F2F0EA" font-size="14">FinBERT · Vercel</text>
+
+    <text x="30" y="282" fill="#AAA99F" font-size="11" letter-spacing="2">DESIGNED · BUILT · DEPLOYED</text>
+    <text x="970" y="282" fill="#F2F0EA" font-size="12" text-anchor="end">VIEW LIVE PROJECT ↗</text>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">Aastha Shanker — Technology Stack</title>
+  <desc id="desc">A monochrome editorial overview of programming languages, frontend, backend, data science, machine learning, NLP, databases, and developer tools.</desc>
+  <defs>
+    <style>
+      .bg{fill:#090909}.line{stroke:#343434;stroke-width:1}.muted{fill:#85857f;font-family:Arial,Helvetica,sans-serif}.main{fill:#f2f0ea;font-family:Arial,Helvetica,sans-serif}.eyebrow{font:600 11px Arial,Helvetica,sans-serif;letter-spacing:2.2px;fill:#aaa99f}.heading{font:600 18px Arial,Helvetica,sans-serif;letter-spacing:.3px;fill:#f2f0ea}.tag{fill:#111;border:1px solid #444;stroke:#454545;stroke-width:1}.tagtext{font:13px Arial,Helvetica,sans-serif;fill:#e4e2da}.small{font:12px Arial,Helvetica,sans-serif;fill:#9a9a92}
+    </style>
+  </defs>
+  <rect class="bg" width="1100" height="760"/>
+  <rect x="26" y="26" width="1048" height="708" fill="none" stroke="#383838"/>
+  <text x="58" y="72" class="eyebrow">CAPABILITIES / TOOLKIT</text>
+  <text x="58" y="119" class="main" font-size="35" font-weight="700" letter-spacing="-1">TECHNOLOGIES I WORK WITH.</text>
+  <text x="60" y="148" class="muted" font-size="13">Software development · Data science · Machine learning · Natural language processing</text>
+  <line x1="58" y1="174" x2="1042" y2="174" class="line"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(58 205)">
+    <text class="eyebrow">01 / PROGRAMMING LANGUAGES</text>
+    <text y="31" class="heading">Languages</text>
+    <g transform="translate(0 53)">
+      <rect class="tag" width="92" height="34"/><text x="46" y="22" text-anchor="middle" class="tagtext">Python</text>
+      <rect class="tag" x="102" width="82" height="34"/><text x="143" y="22" text-anchor="middle" class="tagtext">C++</text>
+      <rect class="tag" x="194" width="64" height="34"/><text x="226" y="22" text-anchor="middle" class="tagtext">C</text>
+      <rect class="tag" x="268" width="112" height="34"/><text x="324" y="22" text-anchor="middle" class="tagtext">JavaScript</text>
+      <rect class="tag" x="390" width="108" height="34"/><text x="444" y="22" text-anchor="middle" class="tagtext">TypeScript</text>
+      <rect class="tag" x="508" width="66" height="34"/><text x="541" y="22" text-anchor="middle" class="tagtext">SQL</text>
+    </g>
+  </g>
+  <line x1="58" y1="315" x2="1042" y2="315" class="line"/>
+
+  <!-- Row 2 -->
+  <g transform="translate(58 345)">
+    <text class="eyebrow">02 / INTERFACES</text>
+    <text y="31" class="heading">Frontend Development</text>
+    <g transform="translate(0 53)">
+      <rect class="tag" width="78" height="34"/><text x="39" y="22" text-anchor="middle" class="tagtext">React</text>
+      <rect class="tag" x="88" width="92" height="34"/><text x="134" y="22" text-anchor="middle" class="tagtext">Angular</text>
+      <rect class="tag" x="190" width="78" height="34"/><text x="229" y="22" text-anchor="middle" class="tagtext">Vite</text>
+      <rect class="tag" x="278" width="86" height="34"/><text x="321" y="22" text-anchor="middle" class="tagtext">HTML5</text>
+      <rect class="tag" x="374" width="78" height="34"/><text x="413" y="22" text-anchor="middle" class="tagtext">CSS3</text>
+      <rect class="tag" x="462" width="126" height="34"/><text x="525" y="22" text-anchor="middle" class="tagtext">Tailwind CSS</text>
+    </g>
+  </g>
+  <g transform="translate(650 345)">
+    <text class="eyebrow">03 / SERVER SIDE</text>
+    <text y="31" class="heading">Backend &amp; APIs</text>
+    <g transform="translate(0 53)">
+      <rect class="tag" width="104" height="34"/><text x="52" y="22" text-anchor="middle" class="tagtext">FastAPI</text>
+      <rect class="tag" x="114" width="102" height="34"/><text x="165" y="22" text-anchor="middle" class="tagtext">REST APIs</text>
+    </g>
+  </g>
+  <line x1="58" y1="455" x2="1042" y2="455" class="line"/>
+
+  <!-- Row 3 -->
+  <g transform="translate(58 485)">
+    <text class="eyebrow">04 / DATA WORK</text>
+    <text y="31" class="heading">Data Science</text>
+    <g transform="translate(0 53)">
+      <rect class="tag" width="88" height="34"/><text x="44" y="22" text-anchor="middle" class="tagtext">NumPy</text>
+      <rect class="tag" x="98" width="92" height="34"/><text x="144" y="22" text-anchor="middle" class="tagtext">Pandas</text>
+      <rect class="tag" x="200" width="122" height="34"/><text x="261" y="22" text-anchor="middle" class="tagtext">scikit-learn</text>
+      <rect class="tag" x="332" width="100" height="34"/><text x="382" y="22" text-anchor="middle" class="tagtext">Streamlit</text>
+    </g>
+  </g>
+  <g transform="translate(650 485)">
+    <text class="eyebrow">05 / INTELLIGENCE</text>
+    <text y="31" class="heading">Machine Learning</text>
+    <g transform="translate(0 53)">
+      <rect class="tag" width="154" height="34"/><text x="77" y="22" text-anchor="middle" class="tagtext">Linear Regression</text>
+      <rect class="tag" x="164" width="166" height="34"/><text x="247" y="22" text-anchor="middle" class="tagtext">Logistic Regression</text>
+      <rect class="tag" x="340" width="86" height="34"/><text x="383" y="22" text-anchor="middle" class="tagtext">FinBERT</text>
+    </g>
+  </g>
+  <line x1="58" y1="595" x2="1042" y2="595" class="line"/>
+
+  <!-- Row 4 -->
+  <g transform="translate(58 625)">
+    <text class="eyebrow">06 / LANGUAGE TECHNOLOGY</text>
+    <text y="31" class="heading">Natural Language Processing</text>
+    <text y="57" class="small">Text preprocessing  /  Sentiment analysis  /  Text classification  /  Model evaluation</text>
+  </g>
+  <g transform="translate(650 625)">
+    <text class="eyebrow">07 / DATA &amp; WORKFLOW</text>
+    <text y="31" class="heading">Databases · Tools · Deployment</text>
+    <text y="57" class="small">PostgreSQL · Neon · Git · GitHub · Jupyter · Vercel · Render</text>
+  </g>
+  <text x="58" y="716" class="muted" font-size="10" letter-spacing="1.1">SELECTED TECHNOLOGIES USED ACROSS PROJECTS, COURSEWORK AND INTERNSHIP WORK</text>
+  <text x="1042" y="716" text-anchor="end" class="muted" font-size="10" letter-spacing="1.1">AS / 2026</text>
+</svg>
