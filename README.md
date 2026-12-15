@@ -4,7 +4,7 @@
 
 <br/>
 
-**SOFTWARE DEVELOPER · DATA SCIENCE ENTHUSIAST**
+**SOFTWARE DEVELOPER · ML ENGINEER**
 
 Engineering software, exploring data, and building systems that solve real problems.
 
